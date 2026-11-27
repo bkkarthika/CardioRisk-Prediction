@@ -1,0 +1,5 @@
+.DS_Store
+health_data.csv
+*.csv
+*.docx
+*.pdf
